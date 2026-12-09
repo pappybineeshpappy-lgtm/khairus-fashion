@@ -1,9 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KHAIRUS FASHION</title>
+<style>
+body{margin:0;font-family:Arial;background:#fff8f5;color:#30202a}
+header{background:#351d2b;color:white;text-align:center;padding:25px}
+header h1{letter-spacing:2px}
+.hero{text-align:center;padding:35px 15px;background:#f5dce4}
+button{background:#8c405b;color:white;border:0;padding:12px;border-radius:7px}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}
+.product{background:white;padding:15px;text-align:center;border-radius:12px;box-shadow:0 2px 8px #ddd}
+.photo{font-size:55px;background:#f5e5eb;padding:20px}
+.price{color:#8c405b;font-weight:bold}
+.cart{padding:15px}
+footer{background:#351d2b;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>KHAIRUS FASHION</h1>
+<p>Style • Beauty • Elegance</p>
+</header>
+<section class="hero">
+<h2>Welcome to KHAIRUS FASHION</h2>
+<p>Your Favourite Fashion Store</p>
+<button onclick="document.getElementById('shop').scrollIntoView()">SHOP NOW</button>
+</section>
+<h2 style="text-align:center" id="shop">Our Collection</h2>
+<div class="products">
+<div class="product">
+<div class="photo">👗</div>
+<h3>Nighty Collection</h3>
+<p class="price">₹499</p>
+<button onclick="add('Nighty Collection',499)">Add to Cart</button>
+</div>
+<div class="product">
+<div class="photo">👚</div>
+<h3>Maxi Collection</h3>
+<p class="price">₹699</p>
+<button onclick="add('Maxi Collection',699)">Add to Cart</button>
+</div>
+<div class="product">
+<div class="photo">🌸</div>
+<h3>Daily Wear</h3>
+<p class="price">₹399</p>
+<button onclick="add('Daily Wear',399)">Add to Cart</button>
+</div>
+<div class="product">
+<div class="photo">✨</div>
+<h3>Premium Collection</h3>
+<p class="price">₹899</p>
+<button onclick="add('Premium Collection',899)">Add to Cart</button>
+</div>
+</div>
+<div class="cart" id="cart">
+<h2>🛒 My Cart</h2>
+<div id="items">Your cart is empty.</div>
+<h3 id="total">Total: ₹0</h3>
+<button onclick="order()">Order on WhatsApp</button>
+</div>
+<footer>
+<h3>KHAIRUS FASHION</h3>
+<p>WhatsApp: +91 97459 30014</p>
+</footer>
+<script>
+let cart=[];
+function add(name,price){
+cart.push({name,price});
+showCart();
+}
 function showCart(){
 let total=0;
 document.getElementById('items').innerHTML=cart.map((item,i)=>{
 total+=item.price;
-return `<p>${item.name} - ₹${item.price}
-<button onclick="removeItem(${i})">Remove</button></p>`;
+return `<p>${item.name} - ₹${item.price} <button onclick="removeItem(${i})">Remove</button></p>`;
 }).join('');
 document.getElementById('total').innerText='Total: ₹'+total;
 }
@@ -14,13 +86,10 @@ showCart();
 function order(){
 if(!cart.length){alert('Please add products first');return;}
 let total=cart.reduce((s,p)=>s+p.price,0);
-let msg='Hello KHAIRUS FASHION! I want to order:\n'+
-cart.map(p=>p.name+' - ₹'+p.price).join('\n')+
-'\nTotal: ₹'+total;
+let msg='Hello KHAIRUS FASHION! I want to order:\n'+cart.map(p=>p.name+' - ₹'+p.price).join('\n')+'\nTotal: ₹'+total;
 window.open('https://wa.me/919745930014?text='+encodeURIComponent(msg),'_blank');
 }
 </script>
 </body>
 </html>
 
-HTML
