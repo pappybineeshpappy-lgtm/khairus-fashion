@@ -1,0 +1,26 @@
+function showCart(){
+let total=0;
+document.getElementById('items').innerHTML=cart.map((item,i)=>{
+total+=item.price;
+return `<p>${item.name} - ₹${item.price}
+<button onclick="removeItem(${i})">Remove</button></p>`;
+}).join('');
+document.getElementById('total').innerText='Total: ₹'+total;
+}
+function removeItem(i){
+cart.splice(i,1);
+showCart();
+}
+function order(){
+if(!cart.length){alert('Please add products first');return;}
+let total=cart.reduce((s,p)=>s+p.price,0);
+let msg='Hello KHAIRUS FASHION! I want to order:\n'+
+cart.map(p=>p.name+' - ₹'+p.price).join('\n')+
+'\nTotal: ₹'+total;
+window.open('https://wa.me/919745930014?text='+encodeURIComponent(msg),'_blank');
+}
+</script>
+</body>
+</html>
+
+HTML
