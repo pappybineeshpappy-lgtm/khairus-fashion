@@ -2,94 +2,60 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KHAIRUS FASHION</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10100e">
+<title>KHAIRUS FASHION | Style • Beauty • Elegance</title>
 <style>
-body{margin:0;font-family:Arial;background:#fff8f5;color:#30202a}
-header{background:#351d2b;color:white;text-align:center;padding:25px}
-header h1{letter-spacing:2px}
-.hero{text-align:center;padding:35px 15px;background:#f5dce4}
-button{background:#8c405b;color:white;border:0;padding:12px;border-radius:7px}
-.products{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}
-.product{background:white;padding:15px;text-align:center;border-radius:12px;box-shadow:0 2px 8px #ddd}
-.photo{font-size:55px;background:#f5e5eb;padding:20px}
-.price{color:#8c405b;font-weight:bold}
-.cart{padding:15px}
-footer{background:#351d2b;color:white;text-align:center;padding:20px}
+:root{--black:#10100e;--gold:#c99a43;--gold2:#f0ce82;--cream:#fbf4e9;--ink:#201b16;--muted:#756b5d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.topbar{background:#090908;color:#f8edda;text-align:center;padding:10px 12px;font-size:12px;letter-spacing:.3px;border-bottom:1px solid #715526}
+header{background:var(--black);color:white;padding:16px 18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.menu,.cartbtn{border:0;background:none;color:var(--gold2);font-size:25px;padding:5px}
+.brand{text-align:center;flex:1}.brandmark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 5px;color:var(--gold2);font-family:Georgia,serif;font-size:24px}
+.brand h1{font: bold 25px Georgia,serif;letter-spacing:1.3px;color:var(--gold2);margin:0}.brand p{font-size:10px;letter-spacing:2px;margin:5px 0 0;color:#e9d5ae}
+.cartbtn{position:relative}.count{position:absolute;top:0;right:-3px;background:var(--gold);color:#17130d;border-radius:50%;font-size:11px;font-weight:bold;width:19px;height:19px;display:grid;place-items:center}
+.hero{margin:0;background:linear-gradient(90deg,rgba(25,18,10,.88),rgba(25,18,10,.18)),url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1400&q=85') center/cover;min-height:390px;display:flex;align-items:center;color:white;padding:38px 25px}
+.herotext{max-width:470px}.eyebrow{font:italic 22px Georgia,serif;color:var(--gold2);margin:0 0 12px}.hero h2{font: bold clamp(38px,9vw,58px) Georgia,serif;line-height:1.03;margin:0 0 14px}.hero p{font-size:16px;line-height:1.5;max-width:300px}.goldbtn{border:0;border-radius:7px;background:linear-gradient(110deg,#e9bd63,#c58e31);color:#17120a;font-weight:bold;padding:13px 23px;display:inline-block;margin-top:10px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);background:#fffaf2;padding:20px 8px;border-bottom:1px solid #ead9bd}.feature{text-align:center;font-size:11px;font-weight:600;border-right:1px solid #ead9bd;padding:3px}.feature:last-child{border:0}.feature span{display:block;font-size:22px;margin-bottom:7px;color:#9a6b25}
+section{padding:28px 16px}.sectiontitle{text-align:center;font: bold 27px Georgia,serif;margin:0 0 20px;color:#1a1712}.sectiontitle:before,.sectiontitle:after{content:"";display:inline-block;width:28px;border-top:1px solid var(--gold);vertical-align:middle;margin:0 10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#fff;border-radius:17px;overflow:hidden;box-shadow:0 5px 15px #4b34151c;border:1px solid #eadfce}.photo{height:190px;background:#e8d8c6 center/cover;position:relative}.photo.nighty{background-image:url('https://images.unsplash.com/photo-1617019114583-affb34d1b3cd?auto=format&fit=crop&w=700&q=80')}.photo.maxi{background-image:url('https://images.unsplash.com/photo-1585487000160-6ebcf107f2a5?auto=format&fit=crop&w=700&q=80')}.photo.wear{background-image:url('https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=80')}.photo.premium{background-image:url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80')}.details{text-align:center;padding:12px 10px 14px}.details h3{font-size:15px;margin:0 0 5px}.price{font-weight:bold;font-size:17px;margin:0 0 10px}.add{width:100%;border:0;border-radius:7px;background:var(--black);color:var(--gold2);padding:11px 8px;font-weight:600}
+.whatsapp{margin:6px 16px 25px;background:var(--black);color:white;border-radius:40px;padding:16px;text-align:center}.whatsapp strong{display:block;color:var(--gold2);font-size:19px;margin-top:5px}.whatsapp a{display:inline-block;margin-top:8px;color:#fff;background:#168b52;padding:9px 16px;border-radius:22px;font-size:13px}
+footer{background:#0c0c0b;color:#e8d8b8;text-align:center;padding:20px 12px 82px;font-size:12px}.footerbrand{font: bold 21px Georgia,serif;color:var(--gold2);letter-spacing:1px;margin-bottom:7px}
+.bottomnav{position:fixed;bottom:0;left:0;right:0;background:#0d0d0c;color:#e9d8b5;display:grid;grid-template-columns:repeat(4,1fr);padding:10px 4px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #7d602d;z-index:5}.bottomnav a{text-align:center;font-size:11px}.bottomnav span{display:block;font-size:21px;margin-bottom:4px;color:var(--gold2)}
+#cartpanel{display:none;position:fixed;inset:0;background:#0009;z-index:10;align-items:flex-end}#cartpanel.open{display:flex}.cartbox{background:#fffaf2;border-radius:18px 18px 0 0;padding:20px;width:100%;max-height:80vh;overflow:auto}.carthead{display:flex;justify-content:space-between;align-items:center}.carthead h2{margin:0;font: bold 24px Georgia,serif}.close{border:0;background:none;font-size:26px}.cartline{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #e5d7c3}.checkout{width:100%;border:0;border-radius:8px;padding:14px;background:#168b52;color:white;font-weight:bold;margin-top:15px}
+@media(min-width:700px){.hero{min-height:500px;padding-left:8%}.grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1100px;margin:auto}.photo{height:250px}section{padding:40px 5%}.features{padding:24px 8%}.brand h1{font-size:32px}}
 </style>
 </head>
 <body>
+<div class="topbar">✦ FREE SHIPPING ON ORDERS ABOVE ₹999 &nbsp; | &nbsp; WhatsApp Orders Available</div>
 <header>
-<h1>KHAIRUS FASHION</h1>
-<p>Style • Beauty • Elegance</p>
+<button class="menu" aria-label="Menu" onclick="document.getElementById('collections').scrollIntoView()">☰</button>
+<div class="brand"><div class="brandmark">K</div><h1>KHAIRUS FASHION</h1><p>STYLE • BEAUTY • ELEGANCE</p></div>
+<button class="cartbtn" aria-label="Open cart" onclick="openCart()">♧<span class="count" id="count">0</span></button>
 </header>
-<section class="hero">
-<h2>Welcome to KHAIRUS FASHION</h2>
-<p>Your Favourite Fashion Store</p>
-<button onclick="document.getElementById('shop').scrollIntoView()">SHOP NOW</button>
-</section>
-<h2 style="text-align:center" id="shop">Our Collection</h2>
-<div class="products">
-<div class="product">
-<div class="photo">👗</div>
-<h3>Nighty Collection</h3>
-<p class="price">₹499</p>
-<button onclick="add('Nighty Collection',499)">Add to Cart</button>
-</div>
-<div class="product">
-<div class="photo">👚</div>
-<h3>Maxi Collection</h3>
-<p class="price">₹699</p>
-<button onclick="add('Maxi Collection',699)">Add to Cart</button>
-</div>
-<div class="product">
-<div class="photo">🌸</div>
-<h3>Daily Wear</h3>
-<p class="price">₹399</p>
-<button onclick="add('Daily Wear',399)">Add to Cart</button>
-</div>
-<div class="product">
-<div class="photo">✨</div>
-<h3>Premium Collection</h3>
-<p class="price">₹899</p>
-<button onclick="add('Premium Collection',899)">Add to Cart</button>
-</div>
-</div>
-<div class="cart" id="cart">
-<h2>🛒 My Cart</h2>
-<div id="items">Your cart is empty.</div>
-<h3 id="total">Total: ₹0</h3>
-<button onclick="order()">Order on WhatsApp</button>
-</div>
-<footer>
-<h3>KHAIRUS FASHION</h3>
-<p>WhatsApp: +91 97459 30014</p>
-</footer>
+<main>
+<div class="hero"><div class="herotext"><p class="eyebrow">New Collection</p><h2>Elegant Styles for Every Occasion</h2><p>Discover beautiful fashion at affordable prices.</p><a class="goldbtn" href="#collections">SHOP NOW&nbsp; →</a></div></div>
+<div class="features"><div class="feature"><span>♧</span>Fast Delivery</div><div class="feature"><span>✧</span>Premium Quality</div><div class="feature"><span>↻</span>Easy Support</div><div class="feature"><span>☏</span>WhatsApp Order</div></div>
+<section id="collections"><h2 class="sectiontitle">Our Collection</h2>
+<div class="grid">
+<article class="card"><div class="photo nighty" role="img" aria-label="Nighty collection"></div><div class="details"><h3>Nighty Collection</h3><p class="price">₹499</p><button class="add" onclick="addToCart('Nighty Collection',499)">＋ Add to Cart</button></div></article>
+<article class="card"><div class="photo maxi" role="img" aria-label="Maxi collection"></div><div class="details"><h3>Maxi Collection</h3><p class="price">₹699</p><button class="add" onclick="addToCart('Maxi Collection',699)">＋ Add to Cart</button></div></article>
+<article class="card"><div class="photo wear" role="img" aria-label="Nighty wear"></div><div class="details"><h3>Nighty Wear</h3><p class="price">₹399</p><button class="add" onclick="addToCart('Nighty Wear',399)">＋ Add to Cart</button></div></article>
+<article class="card"><div class="photo premium" role="img" aria-label="Premium collection"></div><div class="details"><h3>Premium Collection</h3><p class="price">₹899</p><button class="add" onclick="addToCart('Premium Collection',899)">＋ Add to Cart</button></div></article>
+</div></section>
+<div class="whatsapp">Order ചെയ്യാൻ WhatsApp ചെയ്യൂ<strong>+91 97459 30014</strong><a href="https://wa.me/919745930014" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+</main>
+<footer><div class="footerbrand">KHAIRUS FASHION</div>Style • Beauty • Elegance<br><br>© 2026 KHAIRUS FASHION. All rights reserved.</footer>
+<nav class="bottomnav"><a href="#"><span>⌂</span>Home</a><a href="#collections"><span>▦</span>Collections</a><a href="https://wa.me/919745930014" target="_blank" rel="noopener"><span>☏</span>WhatsApp</a><a href="#" onclick="openCart();return false"><span>♧</span>Cart</a></nav>
+<div id="cartpanel" onclick="if(event.target===this)closeCart()"><div class="cartbox"><div class="carthead"><h2>My Cart</h2><button class="close" onclick="closeCart()">×</button></div><div id="cartitems">Your cart is empty.</div><div class="cartline"><strong>Total</strong><strong id="total">₹0</strong></div><button class="checkout" onclick="checkout()">Order on WhatsApp</button></div></div>
 <script>
-let cart=[];
-function add(name,price){
-cart.push({name,price});
-showCart();
-}
-function showCart(){
-let total=0;
-document.getElementById('items').innerHTML=cart.map((item,i)=>{
-total+=item.price;
-return `<p>${item.name} - ₹${item.price} <button onclick="removeItem(${i})">Remove</button></p>`;
-}).join('');
-document.getElementById('total').innerText='Total: ₹'+total;
-}
-function removeItem(i){
-cart.splice(i,1);
-showCart();
-}
-function order(){
-if(!cart.length){alert('Please add products first');return;}
-let total=cart.reduce((s,p)=>s+p.price,0);
-let msg='Hello KHAIRUS FASHION! I want to order:\n'+cart.map(p=>p.name+' - ₹'+p.price).join('\n')+'\nTotal: ₹'+total;
-window.open('https://wa.me/919745930014?text='+encodeURIComponent(msg),'_blank');
-}
+const cart=[];
+function addToCart(name,price){cart.push({name,price});document.getElementById('count').textContent=cart.length;renderCart();alert(name+' added to cart');}
+function renderCart(){const el=document.getElementById('cartitems');if(!cart.length){el.textContent='Your cart is empty.';}else{el.innerHTML=cart.map((x,i)=>`<div class="cartline"><span>${x.name}</span><span>₹${x.price} <button onclick="removeItem(${i})" aria-label="Remove item">×</button></span></div>`).join('');}document.getElementById('total').textContent='₹'+cart.reduce((s,x)=>s+x.price,0);}
+function removeItem(i){cart.splice(i,1);document.getElementById('count').textContent=cart.length;renderCart();}
+function openCart(){document.getElementById('cartpanel').classList.add('open');renderCart();}
+function closeCart(){document.getElementById('cartpanel').classList.remove('open');}
+function checkout(){if(!cart.length){alert('Please add products to your cart first.');return;}const total=cart.reduce((s,x)=>s+x.price,0);const lines=cart.map(x=>`- ${x.name}: ₹${x.price}`).join('%0A');const msg=`Hello KHAIRUS FASHION, I would like to order:%0A${lines}%0A Total: ₹${total}`;window.open('https://wa.me/919745930014?text='+encodeURIComponent(decodeURIComponent(msg)),'_blank');}
 </script>
-</body>
-</html>
-
+</body></html>
