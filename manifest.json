@@ -10,9 +10,9 @@
   "theme_color": "#21151c",
   "icons": [
     {
-      "src": "./file_000000003f4482118486b97d57114505.png",
+      "src": "./file_000000004e7c82118b543f7a6545ce7d.webp",
       "sizes": "any",
-      "type": "image/png",
+      "type": " image/webp",
       "purpose": "any"
     }
   ]
