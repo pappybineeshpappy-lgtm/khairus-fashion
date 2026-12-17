@@ -162,6 +162,11 @@ let lines=cart.map(x=>x.name+' - ₹'+x.price).join('\n');
 let msg='Hello KHAIRUS FASHION, I would like to order:\n'+lines+'\nTotal: ₹'+total;
 window.open('https://wa.me/919745930014?text='+encodeURIComponent(msg),'_blank');
 }
+function showProducts(){
+const p=document.getElementById('products');
+p.style.display='block';
+p.scrollIntoView({behavior:'smooth'});
+}
 </script>
 </body>
 </html>
