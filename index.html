@@ -168,7 +168,7 @@ z-index:3;
 <nav>
 <a href="#" onclick="window.scrollTo(0,0);return false"><span>⌂</span>Home</a>
 <a href="https://wa.me/919745930014"><span>♡</span>WhatsApp</a>
-<a href="#" onclick="openCart();return false"><span>🛍</span>Cart</a>
+<a href="#" onclick="openCart();return false"><span>🛍</span>Cart (<b id="navCount">0</b>)</a>
 </nav>
 
 <div id="cart" onclick="if(event.target===this)closeCart()">
@@ -190,6 +190,7 @@ document.getElementById('products').scrollIntoView({behavior:'smooth'});
 function addCart(name,price){
 cart.push({name,price});
 document.getElementById('count').textContent=cart.length;
+document.getElementById('navCount').textContent=cart.length;
 renderCart();
 alert('KHAIRUS FASHION: '+name+' added to cart');
 }
