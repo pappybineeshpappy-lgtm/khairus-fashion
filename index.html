@@ -208,6 +208,127 @@ let lines=cart.map(x=>x.name+' - ₹'+x.price).join('\n');
 let msg='Hello KHAIRUS FASHION, I would like to order:\n'+lines+'\nTotal: ₹'+total;
 window.open('https://wa.me/919745930014?text='+encodeURIComponent(msg),'_blank');
 }
+
+const collections = {
+  "Maxi Collection": {
+    price: 699,
+    items: [
+      "Floral Maxi Dress",
+      "Elegant Printed Maxi",
+      "Classic Long Maxi",
+      "Summer Maxi",
+      "Party Wear Maxi",
+      "Anarkali Maxi",
+      "Cotton Maxi",
+      "Designer Maxi",
+      "Everyday Maxi",
+      "Premium Maxi"
+    ]
+  },
+  "Nighty Collection": {
+    price: 499,
+    items: [
+      "Floral Cotton Nighty",
+      "Printed Nighty",
+      "Soft Rayon Nighty",
+      "Classic Nighty",
+      "Elegant Nighty",
+      "Daily Wear Nighty",
+      "Lace Nighty",
+      "Comfort Nighty",
+      "Premium Nighty",
+      "Beautiful Nighty"
+    ]
+  },
+  "Night Wear": {
+    price: 399,
+    items: [
+      "Soft Night Suit",
+      "Cotton Sleepwear",
+      "Printed Night Set",
+      "Comfort Set",
+      "Casual Night Dress",
+      "Floral Sleepwear",
+      "Classic Night Set",
+      "Everyday Night Wear",
+      "Premium Sleep Set",
+      "Relaxed Night Dress"
+    ]
+  },
+  "Premium Collection": {
+    price: 899,
+    items: [
+      "Premium Designer Dress",
+      "Elegant Party Wear",
+      "Luxury Floral Dress",
+      "Classic Premium Wear",
+      "Festive Collection",
+      "Graceful Designer Wear",
+      "Premium Anarkali",
+      "Special Occasion Dress",
+      "Elegant Long Dress",
+      "Signature Collection"
+    ]
+  }
+};
+
+function openCategory(name) {
+  const data = collections[name];
+  if (!data) return;
+
+  let page = document.getElementById("categoryPage");
+
+  if (!page) {
+    page = document.createElement("section");
+    page.id = "categoryPage";
+    page.style.cssText =
+      "position:fixed;inset:0;z-index:30;background:#fff8fb;overflow:auto;padding:18px 14px 80px";
+    document.body.appendChild(page);
+  }
+
+  page.innerHTML = `
+    <button class="shop" onclick="backToCategories()">
+      ↩ Back to Collections
+    </button>
+    <h2 class="heading">${name}</h2>
+    <div class="products" id="categoryGrid"></div>
+  `;
+
+  const grid = page.querySelector("#categoryGrid");
+
+  data.items.forEach((item, i) => {
+    const price = data.price + i * 50;
+
+    const card = document.createElement("div");
+    card.className = "card";
+
+    card.innerHTML = `
+      <img src="https://placehold.co/500x650/fce4ec/663344?text=Fashion+Model+${i + 1}"
+           alt="${item}">
+      <div class="details">
+        <h3>${item}</h3>
+        <p class="price">₹${price}</p>
+        <button class="add">+ Add to Cart</button>
+      </div>
+    `;
+
+    card.querySelector("button").onclick =
+      () => addCart(item, price);
+
+    grid.appendChild(card);
+  });
+
+  page.style.display = "block";
+}
+
+function backToCategories() {
+  const page = document.getElementById("categoryPage");
+  if (page) page.style.display = "none";
+
+  document.getElementById("products")
+    .scrollIntoView({ behavior: "smooth" });
+}
+
 </script>
 </body>
 </html>
