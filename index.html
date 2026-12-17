@@ -191,7 +191,7 @@ function addCart(name,price){
 cart.push({name,price});
 document.getElementById('count').textContent=cart.length;
 renderCart();
-alert(name+' added to cart');
+alert('KHAIRUS FASHION: '+name+' added to cart');
 }
 function renderCart(){
 document.getElementById('items').innerHTML=cart.length?cart.map((x,i)=>`<div class="cartline"><span>${x.name} - ₹${x.price}</span><button onclick="removeItem(${i})">✕</button></div>`).join(''):'Your cart is empty.';
