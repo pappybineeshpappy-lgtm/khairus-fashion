@@ -1,0 +1,19 @@
+{
+  "name": "KHAIRUS FASHION",
+  "short_name": "KHAIRUS",
+  "description": "Ladies Fashion Shopping",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff8fb",
+  "theme_color": "#21151c",
+  "icons": [
+    {
+      "src": "./file_00000000a72c8211b17da1c1c06edc1c.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
