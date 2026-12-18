@@ -6,13 +6,13 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#fff8fb",
+  "background_color": "#ffffff",
   "theme_color": "#21151c",
   "icons": [
     {
-      "src": "./file_000000004e7c82118b543f7a6545ce7d.webp",
-      "sizes": "any",
-      "type": " image/webp",
+      "src": "./khairus-fashion-logo.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
