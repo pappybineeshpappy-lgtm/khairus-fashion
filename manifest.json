@@ -4,7 +4,7 @@
   "description": "Ladies Fashion Shopping",
   "start_url": "./",
   "scope": "./",
-  "display": "fullscreen"
+  "display": "fullscreen",
   "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#21151c",
